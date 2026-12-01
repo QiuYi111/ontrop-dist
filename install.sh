@@ -1,8 +1,8 @@
 #!/bin/sh
 # GitHub-free ontrop installer: all downloads come from jsDelivr.
 set -eu
-VERSION="0.3.8"
-BASE="https://cdn.jsdelivr.net/gh/QiuYi111/ontrop-dist@v0.3.8"
+VERSION="0.3.9"
+BASE="https://cdn.jsdelivr.net/gh/QiuYi111/ontrop-dist@v0.3.9"
 PREFIX="${ONTROP_PREFIX:-$HOME/.local}"
 case "$(uname -s)" in Darwin) ;; *) echo "ontrop: macOS only" >&2; exit 1;; esac
 case "$(uname -m)" in arm64) ARCH=arm64;; x86_64) ARCH=x86_64;; *) echo "unsupported arch" >&2; exit 1;; esac
